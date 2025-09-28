@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - BMI Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html" class="back-link">← Back to Home</a>
+            <h1>Contact Us</h1>
+            <p class="subtitle">Get in touch with BMI Calculator support</p>
+        </header>
+        
+        <main>
+            <div class="contact-form-container">
+                <div class="contact-intro">
+                    <h2>We'd love to hear from you</h2>
+                    <p>Have questions about BMI Calculator? Need support with the app features or calculations? Send us a message and we'll get back to you as soon as possible.</p>
+                    <div class="privacy-note">
+                        <p><strong>Privacy Note:</strong> Even when contacting support, we maintain our commitment to your privacy. Your contact information will only be used to respond to your inquiry.</p>
+                    </div>
+                </div>
+                
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name *</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            class="form-input" 
+                            placeholder="Enter your full name"
+                            required
+                        >
+                        <div class="error-message" id="nameError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email *</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            class="form-input" 
+                            placeholder="Enter your email address"
+                            required
+                        >
+                        <div class="error-message" id="emailError"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject</label>
+                        <select id="subject" name="subject" class="form-input">
+                            <option value="">Select a topic (optional)</option>
+                            <option value="app-support">App Support</option>
+                            <option value="bmi-calculation">BMI Calculation Questions</option>
+                            <option value="feature-request">Feature Request</option>
+                            <option value="bug-report">Bug Report</option>
+                            <option value="privacy-question">Privacy Question</option>
+                            <option value="general-inquiry">General Inquiry</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message *</label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            class="form-textarea" 
+                            placeholder="Tell us how we can help you with BMI Calculator. Please note: We cannot provide medical advice or interpret BMI results."
+                            rows="6"
+                            required
+                        ></textarea>
+                        <div class="error-message" id="messageError"></div>
+                    </div>
+
+                    <div class="medical-disclaimer">
+                        <p><strong>Important:</strong> BMI Calculator support cannot provide medical advice, diagnose health conditions, or interpret BMI results. For health-related questions, please consult qualified healthcare professionals.</p>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="submit-text">Send Message</span>
+                        <span class="submit-loading">Sending...</span>
+                    </button>
+                </form>
+                
+                <div class="success-message" id="successMessage">
+                    <h3>Message Sent Successfully!</h3>
+                    <p>Thank you for contacting BMI Calculator support. We'll get back to you within 24-48 hours.</p>
+                </div>
+
+                <!-- <div class="contact-alternatives">
+                    <h3>Other Ways to Get Help</h3>
+                    <div class="help-options">
+                        <div class="help-option">
+                            <h4>App Settings</h4>
+                            <p>Check the app's built-in help section and settings for common questions and troubleshooting.</p>
+                        </div>
+                        <div class="help-option">
+                            <h4>Privacy Questions</h4>
+                            <p>For detailed information about our privacy practices, please review our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+                        </div>
+                        <div class="help-option">
+                            <h4>Terms of Use</h4>
+                            <p>For questions about app usage and limitations, see our <a href="terms-of-service.html">Terms of Service</a>.</p>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2025 BMI Calculator. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="contact.js"></script>
+</body>
+</html>
